@@ -69,7 +69,3 @@ consistency of the discovered relationships.
 - Equation discovery
 - Sparse regression
 - Direct numerical simulation
-
-## Publications and Resources
-
-[SPIDER methodology and governing equations](#methodology)
