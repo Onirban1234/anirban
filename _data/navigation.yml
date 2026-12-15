@@ -1,7 +1,5 @@
 main:
   - title: "Research"
     url: /research/
-  - title: "Musings"
-    url: /posts/
   - title: "About"
     url: /about/

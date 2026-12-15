@@ -13,11 +13,11 @@
 # you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
-title: Anirban Bhattacharjee | Research and Opinions
+title: Anirban Bhattacharjee | Research
 email: anibhatta1240@gmail.com
-description: >- # this means to ignore newlines until "baseurl:"
+description: >-
   Scientific machine learning, computational physics,
-  fluid dynamics, and occasional musings beyond science.
+  and fluid dynamics.
 #twitter_username: username
 url: "https://Onirban1234.github.io"
 baseurl: "/musingsofanirban"
@@ -58,25 +58,16 @@ plugins:
   - jekyll-include-cache
 
 author:
-  name   : "Anirban Bhattacharjee"
-  avatar : "/assets/images/photo.jpg"
-  bio    : "Ph.D. student at Georgia Tech | Scientific Machine Learning, Computational Physics & Fluid Dynamics."
+  name: "Anirban Bhattacharjee"
+  avatar: "/assets/images/photo.jpg"
+  bio: "Ph.D. student at Georgia Tech. Scientific Machine Learning, Computational Physics & Fluid Dynamics."
   links:
-#    - label: "Website"
-#      icon: "fas fa-fw fa-link"
-#      url: "https://https://onirban1234.github.io/musingsofanirban/"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/Onirban1234"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       url: "https://instagram.com/wojak_horseman"
 
 footer:
   links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/Onirban1234"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       url: "https://instagram.com/wojak_horseman"
