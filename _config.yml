@@ -1,8 +1,67 @@
+# Site settings
+title: "Anirban Bhattacharjee | Research"
+
+email: "abhattac315@gatech.edu"
+
+description: >-
+  Scientific machine learning, computational physics,
+  and fluid dynamics.
+
+url: "https://Onirban1234.github.io"
+baseurl: "/musingsofanirban"
+
+# Theme settings
+minimal_mistakes_skin: default
+remote_theme: mmistakes/minimal-mistakes
+search: true
+
+# Build settings
+markdown: kramdown
+
+# Output settings
+permalink: /:categories/:title/
+paginate: 5
+paginate_path: /page:num/
+timezone: America/New_York
+
+include:
+  - _pages
+
+# Plugins
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jemoji
+  - jekyll-include-cache
+
+# Author profile
 author:
   name: "Anirban Bhattacharjee"
   avatar: "/assets/images/photo.jpg"
   bio: "Ph.D. student at Georgia Tech. Scientific Machine Learning, Computational Physics & Fluid Dynamics."
+  location: "Atlanta, Georgia"
 
+  links:
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:abhattac315@gatech.edu"
+
+    - label: "Google Scholar"
+      icon: "fas fa-fw fa-graduation-cap"
+      url: "https://scholar.google.com/citations?user=VCImE3QAAAAJ&hl=en"
+
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/anirban-"
+
+    - label: "Research Lab"
+      icon: "fas fa-fw fa-university"
+      url: "https://flow.me.gatech.edu/"
+
+# Footer
+footer:
   links:
     - label: "Google Scholar"
       icon: "fas fa-fw fa-graduation-cap"
@@ -12,20 +71,33 @@ author:
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/anirban-"
 
-    - label: "Email"
-      icon: "fas fa-fw fa-envelope"
-      url: "mailto:abhattac315@gatech.edu"
+# Default page settings
+defaults:
+  # Posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: true
+      share: true
+      related: true
 
-    - label: "Research Lab"
-      icon: "fas fa-fw fa-university"
-      url: "https://flow.me.gatech.edu/"
+  # Pages
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
 
-  footer:
-    links:
-    - label: "Google Scholar"
-      icon: "fas fa-fw fa-graduation-cap"
-      url: "https://scholar.google.com/citations?user=VCImE3QAAAAJ&hl=en"
+# Archives
+category_archive:
+  type: liquid
+  path: /categories/
 
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://www.linkedin.com/in/anirban-"
+tag_archive:
+  type: liquid
+  path: /tags/
