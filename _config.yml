@@ -8,9 +8,11 @@ description: >-
   and fluid dynamics.
 
 url: "https://Onirban1234.github.io"
-baseurl: "/musingsofanirban"
+baseurl: "/anirban"
 
 # Theme settings
+atom_feed:
+  hide: true
 minimal_mistakes_skin: default
 remote_theme: mmistakes/minimal-mistakes
 search: true
