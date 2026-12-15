@@ -1,5 +1,7 @@
 main:
   - title: "Research"
     url: /research/
+  - title: "CV"
+    url: /assets/files/Anirban_Bhattacharjee_CV.pdf
   - title: "About"
     url: /about/

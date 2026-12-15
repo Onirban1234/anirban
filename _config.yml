@@ -13,6 +13,7 @@ baseurl: "/anirban"
 # Theme settings
 atom_feed:
   hide: true
+
 minimal_mistakes_skin: default
 remote_theme: mmistakes/minimal-mistakes
 search: true
@@ -49,6 +50,10 @@ author:
     - label: "Email"
       icon: "fas fa-fw fa-envelope"
       url: "mailto:abhattac315@gatech.edu"
+
+    - label: "CV"
+      icon: "fas fa-fw fa-file-pdf"
+      url: "/assets/files/Anirban_Bhattacharjee_CV.pdf"
 
     - label: "Google Scholar"
       icon: "fas fa-fw fa-graduation-cap"
