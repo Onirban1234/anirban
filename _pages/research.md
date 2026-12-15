@@ -6,12 +6,16 @@ author_profile: true
 ---
 
 <style>
+  .research-list {
+    margin-top: 10px;
+  }
+
   .research-card {
     display: grid;
-    grid-template-columns: minmax(0, 35%) minmax(0, 1fr);
-    align-items: center;
-    gap: 20px;
-    padding: 25px 0;
+    grid-template-columns: minmax(0, 32%) minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+    padding: 22px 0;
     border-bottom: 1px solid #e5e5e5;
   }
 
@@ -24,12 +28,19 @@ author_profile: true
     text-align: center;
   }
 
+  .research-thumbnail > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 160px;
+  }
+
   .research-thumbnail img {
     display: block;
     width: 100%;
-    max-height: 200px;
+    height: 160px;
     object-fit: contain;
-    border-radius: 6px;
+    border-radius: 4px;
     margin: 0 auto;
   }
 
@@ -38,11 +49,24 @@ author_profile: true
   }
 
   .research-content h3 {
-    margin: 0 0 10px 0;
+    font-size: 0.95em;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 8px 0;
+  }
+
+  .research-content h3 a {
+    text-decoration: none;
+  }
+
+  .research-content h3 a:hover {
+    text-decoration: underline;
   }
 
   .research-content p {
-    margin: 0 0 10px 0;
+    font-size: 0.85em;
+    line-height: 1.5;
+    margin: 0 0 8px 0;
   }
 
   .research-content p:last-child {
@@ -50,43 +74,53 @@ author_profile: true
   }
 
   .research-content .research-meta {
-    font-size: 0.85em;
+    font-size: 0.72em;
     font-style: italic;
+    color: #666;
+    line-height: 1.5;
   }
 
   .research-thumbnail .image-credit {
-    font-size: 0.60em;
+    font-size: 0.55em;
+    line-height: 1.4;
     text-align: center;
     margin: 5px 0 0 0;
   }
 
   .research-equation {
-    font-size: 0.75em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 160px;
+    font-size: 0.70em;
     background: transparent;
     text-align: center;
     overflow-x: auto;
-    padding: 5px 0;
   }
 
   @media screen and (max-width: 700px) {
     .research-card {
       grid-template-columns: minmax(0, 1fr);
-      gap: 15px;
+      gap: 12px;
       padding: 20px 0;
     }
 
     .research-thumbnail {
       width: 100%;
-      max-width: 300px;
+      max-width: 280px;
       margin: 0 auto;
     }
 
+    .research-content h3 {
+      font-size: 1em;
+    }
+
     .research-thumbnail img {
-      max-height: 180px;
+      height: 160px;
     }
 
     .research-equation {
-      font-size: 0.9em;
+      font-size: 0.85em;
     }
   }
 </style>
