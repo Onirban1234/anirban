@@ -44,6 +44,13 @@ light, and neutrally buoyant particles.
 - Investigated the effect of the Basset history force
   on particle clustering and dispersion.
 
+## Research Areas
+
+- Inertial particle dynamics
+- Turbulent dispersion
+- Preferential clustering
+- Lyapunov exponents
+
 ## Publications and Resources
 
 ### Master's Thesis

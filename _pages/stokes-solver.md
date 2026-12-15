@@ -53,6 +53,13 @@ pipe flow:
 - The independence of Fourier modes enabled a highly
   scalable computational framework.
 
+## Research Areas
+
+- Time-periodic flows
+- Spectral methods
+- Mixed finite-element methods
+- Parallel computing
+
 ## Publications and Resources
 
 C. Meng, **A. Bhattacharjee**, and M. Esmaily.

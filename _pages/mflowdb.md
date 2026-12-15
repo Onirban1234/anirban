@@ -28,14 +28,16 @@ regimes.
   </figcaption>
 </figure>
 
-## Database at a Glance
+## Research Contributions
+
+### Database at a Glance
 
 - Approximately **80 TB** of scientific data.
 - Over **10,000** realizations.
 - Over **80,000** snapshots.
 - High-fidelity numerical simulations and experimental datasets.
 
-## Flow Configurations
+### Flow Configurations
 
 - Stationary homogeneous isotropic turbulence.
 - Turbulent channel flows.
@@ -43,7 +45,7 @@ regimes.
 - Droplet and bubble collisions.
 - Experimental multiphase flows.
 
-## Scientific Machine Learning Applications
+### Scientific Machine Learning Applications
 
 MFlowDB provides a foundation for developing and benchmarking
 machine learning models across diverse multiphase flow regimes,
@@ -54,6 +56,13 @@ including:
 - Physics-informed machine learning.
 - Data-driven discovery of governing equations.
 - Generalization across physical parameters and flow configurations.
+
+## Research Areas
+
+- Multiphase flows
+- Scientific machine learning
+- Subgrid-scale modeling
+- Equation discovery
 
 ## Publications and Resources
 

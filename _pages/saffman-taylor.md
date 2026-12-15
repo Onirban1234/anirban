@@ -38,12 +38,19 @@ channel geometry.
 - Performed high-speed imaging and quantitative image
   processing to characterize finger widths.
 
-## Key Findings of the Study
+## Key Findings
 
 - Classification of fingering patterns into ramified
   and unified morphologies.
 - Identification of three distinct flow regimes dominated
   by yield stress, viscosity, and aspect ratio–buoyancy effects.
+
+## Research Areas
+
+- Viscous fingering
+- Viscoplastic flows
+- Interfacial instability
+- Hele–Shaw flows
 
 ## Publications and Resources
 

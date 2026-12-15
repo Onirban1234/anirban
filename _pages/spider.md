@@ -22,7 +22,9 @@ This project investigates data-driven physics discovery in
 incompressible two-phase turbulent flows using direct numerical
 simulation (DNS) data.
 
-## Methodology
+## Research Contributions
+
+### Methodology
 
 The project explores SPIDER, a sparse regression-based
 framework for discovering governing physical relationships
@@ -44,7 +46,7 @@ $$
 \nabla\cdot\mathbf{u}=0
 $$
 
-## Research Objectives
+### Research Objectives
 
 - Discover interpretable physical relationships directly
   from multiphase turbulent flow data.
@@ -54,9 +56,20 @@ $$
 - Assess the robustness of discovered relationships across
   different physical regimes.
 
-## Current Status
+## Preliminary Findings
 
 Preliminary results have been obtained using DNS data of
 incompressible two-phase turbulence. Ongoing research focuses
 on evaluating the accuracy, robustness, and physical
 consistency of the discovered relationships.
+
+## Research Areas
+
+- Multiphase turbulence
+- Equation discovery
+- Sparse regression
+- Direct numerical simulation
+
+## Publications and Resources
+
+[SPIDER methodology and governing equations](#methodology)

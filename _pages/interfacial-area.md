@@ -41,6 +41,13 @@ physics-informed loss function derived from fractal interface theory.
 - Demonstrated that the effectiveness of physical constraints
   depends on the underlying flow physics.
 
+## Research Areas
+
+- Physics-informed machine learning
+- Multiphase turbulence
+- Subgrid modeling
+- Fractal interface theory
+
 ## Publications and Resources
 
 **A. Bhattacharjee**, L. H. Hatashita, and S. S. Jain.

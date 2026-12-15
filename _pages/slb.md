@@ -23,7 +23,7 @@ My work spanned new product design, mechanical engineering
 analysis, experimental verification and validation,
 manufacturing support, and commercialization.
 
-## Selected Projects
+## Research Contributions
 
 ### Downhole Chemical Dispersion System
 
@@ -33,16 +33,6 @@ scale mitigation.
 
 The development resulted in a granted United States patent,
 on which I am the first listed inventor.
-
-**Patent:** System and methodology for chemical dispersion
-within a wellbore.
-
-**A. Bhattacharjee**, A. Tripathi, A. Dikshit,
-J. Susmarski, and B. Carroll.
-
-US Patent 12,000,259 B2, granted June 4, 2024.
-
-[View granted patent](https://patents.google.com/patent/US12000259B2/en){: .btn .btn--primary}
 
 ### Sand Fallback Shield
 
@@ -55,10 +45,60 @@ The technology facilitates pump restart and improves
 operational reliability in wells with significant
 solids production.
 
-[View commercial product](https://www.slb.com/products-and-services/innovating-in-oil-and-gas/completions/artificial-lift/electrical-submersible-pumps/sand-fallback-shield){: .btn .btn--primary}
-
 I presented the associated work at the 2023 SPE Annual
 Technical Conference and Exhibition (ATCE).
+
+### Vortex-Based Solid-Liquid Separation
+
+Designed a downhole vortex desander utilizing centrifugal
+forces to separate solid particles from the surrounding
+fluid.
+
+### Engineering and Manufacturing
+
+- Designed over 100 sand screens, inflow control assemblies,
+  and injection control assemblies.
+- Performed mechanical design and engineering analysis,
+  including tensile, burst, and collapse rating evaluations.
+- Resolved approximately 100 manufacturing non-conformances.
+- Conducted product verification and validation testing.
+- Implemented continuous design improvements for commercial
+  production.
+
+### Technical Expertise
+
+- Multiphase flow applications
+- Solid-liquid separation
+- Mechanical design and analysis
+- Flow control systems
+- Product development and commercialization
+- Experimental verification and validation
+- Creo and Enovia
+
+## Research Areas
+
+- Downhole flow control
+- Chemical dispersion
+- Solid-liquid separation
+- Pump protection
+
+## Publications and Resources
+
+### Downhole Chemical Dispersion Patent
+
+**Patent:** System and methodology for chemical dispersion
+within a wellbore.
+
+**A. Bhattacharjee**, A. Tripathi, A. Dikshit,
+J. Susmarski, and B. Carroll.
+
+US Patent 12,000,259 B2, granted June 4, 2024.
+
+[View granted patent](https://patents.google.com/patent/US12000259B2/en){: .btn .btn--primary}
+
+### Sand Fallback Shield Product and Conference Paper
+
+[View commercial product](https://www.slb.com/products-and-services/innovating-in-oil-and-gas/completions/artificial-lift/electrical-submersible-pumps/sand-fallback-shield){: .btn .btn--primary}
 
 **Conference Publication**
 
@@ -70,30 +110,3 @@ Protection and Active 3D Dispersion System Improve ESP
 Performance in Multiple Wells."
 
 [Read the conference paper](https://onepetro.org/SPEATCE/proceedings-abstract/23ATCE/23ATCE/D021S014R004/535494){: .btn .btn--primary}
-
-### Vortex-Based Solid-Liquid Separation
-
-Designed a downhole vortex desander utilizing centrifugal
-forces to separate solid particles from the surrounding
-fluid.
-
-## Engineering and Manufacturing
-
-- Designed over 100 sand screens, inflow control assemblies,
-  and injection control assemblies.
-- Performed mechanical design and engineering analysis,
-  including tensile, burst, and collapse rating evaluations.
-- Resolved approximately 100 manufacturing non-conformances.
-- Conducted product verification and validation testing.
-- Implemented continuous design improvements for commercial
-  production.
-
-## Technical Expertise
-
-- Multiphase flow applications
-- Solid-liquid separation
-- Mechanical design and analysis
-- Flow control systems
-- Product development and commercialization
-- Experimental verification and validation
-- Creo and Enovia

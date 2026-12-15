@@ -48,6 +48,13 @@ secondary instabilities, and scalar transport.
   to buoyancy to explain the mechanisms governing finger
   growth and saturation.
 
+## Research Areas
+
+- Double-diffusive instability
+- Stratified convection
+- Scalar transport
+- Direct numerical simulation
+
 ## Publications and Resources
 
 M. Mohaghar, **A. Bhattacharjee**, S. S. Jain,

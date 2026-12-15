@@ -42,6 +42,15 @@ emulsions. These effects become more pronounced when
 surfactant transport is dominated by surface convection
 rather than diffusion.
 
+## Research Areas
+
+- Multiphase fluid mechanics
+- Asymptotic analysis
+- Perturbation theory
+- Interfacial transport
+- Surfactant dynamics
+- Emulsion rheology
+
 ## Publications and Resources
 
 S. Das, **A. Bhattacharjee**, and S. Chakraborty (2018).
@@ -52,12 +61,3 @@ in linear flows."
 *Physics of Fluids*, **30**, 032005.
 
 [Read the paper](https://doi.org/10.1063/1.5022619){: .btn .btn--primary}
-
-## Research Areas
-
-- Multiphase fluid mechanics
-- Asymptotic analysis
-- Perturbation theory
-- Interfacial transport
-- Surfactant dynamics
-- Emulsion rheology
