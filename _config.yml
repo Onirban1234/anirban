@@ -53,7 +53,7 @@ author:
 
     - label: "CV"
       icon: "fas fa-fw fa-file-pdf"
-      url: "/assets/files/Anirban_Bhattacharjee_CV.pdf"
+      url: "https://onirban1234.github.io/anirban/assets/files/Anirban_Bhattacharjee_CV.pdf"
 
     - label: "Google Scholar"
       icon: "fas fa-fw fa-graduation-cap"
