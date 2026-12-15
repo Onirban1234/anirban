@@ -5,9 +5,12 @@ layout: single
 author_profile: true
 ---
 
-**Cornell University | 2019-2021**
+{% include research-project-style.html %}
 
-### Overview
+Cornell University | 2019–2021
+{: .research-project-meta}
+
+## Overview
 
 The preferential clustering and dispersion of inertial
 particles in turbulent flows play an important role in
@@ -18,7 +21,7 @@ This research investigated the dynamics of particles with
 finite particle-to-fluid density ratios, including heavy,
 light, and neutrally buoyant particles.
 
-### Methodology
+## Research Contributions
 
 - Analytical modeling of particle dynamics using the
   Maxey-Riley equation.
@@ -28,7 +31,7 @@ light, and neutrally buoyant particles.
   oscillatory, straining, and rotating flow fields.
 - Numerical validation of analytical predictions.
 
-### Key Findings
+## Key Findings
 
 - Analytically explained the non-monotonic dependence of
   particle clustering on the Stokes number for finite-density
@@ -40,6 +43,8 @@ light, and neutrally buoyant particles.
   particles exhibit dispersion.
 - Investigated the effect of the Basset history force
   on particle clustering and dispersion.
+
+## Publications and Resources
 
 ### Master's Thesis
 

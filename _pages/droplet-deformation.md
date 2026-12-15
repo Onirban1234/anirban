@@ -5,7 +5,10 @@ layout: single
 author_profile: true
 ---
 
-**Indian Institute of Technology Kharagpur | 2017–2018**
+{% include research-project-style.html %}
+
+Indian Institute of Technology Kharagpur | 2017–2018
+{: .research-project-meta}
 
 ## Overview
 
@@ -39,7 +42,7 @@ emulsions. These effects become more pronounced when
 surfactant transport is dominated by surface convection
 rather than diffusion.
 
-## Publication
+## Publications and Resources
 
 S. Das, **A. Bhattacharjee**, and S. Chakraborty (2018).
 "Influence of interfacial slip on the suspension rheology
@@ -48,7 +51,7 @@ in linear flows."
 
 *Physics of Fluids*, **30**, 032005.
 
-[Read the publication](https://doi.org/10.1063/1.5022619)
+[Read the paper](https://doi.org/10.1063/1.5022619){: .btn .btn--primary}
 
 ## Research Areas
 

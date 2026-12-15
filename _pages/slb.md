@@ -5,9 +5,12 @@ layout: single
 author_profile: true
 ---
 
-**Mechanical Engineer | Schlumberger (SLB)**
+{% include research-project-style.html %}
 
-Houston, Texas | November 2021 – May 2024
+Schlumberger (SLB) | Houston, Texas | November 2021 – May 2024
+{: .research-project-meta}
+
+**Mechanical Engineer**
 
 ## Overview
 
@@ -39,7 +42,7 @@ J. Susmarski, and B. Carroll.
 
 US Patent 12,000,259 B2, granted June 4, 2024.
 
-[View granted patent](https://patents.google.com/patent/US12000259B2/en)
+[View granted patent](https://patents.google.com/patent/US12000259B2/en){: .btn .btn--primary}
 
 ### Sand Fallback Shield
 
@@ -52,7 +55,7 @@ The technology facilitates pump restart and improves
 operational reliability in wells with significant
 solids production.
 
-[Commercial product – SLB Sand Fallback Shield](https://www.slb.com/products-and-services/innovating-in-oil-and-gas/completions/artificial-lift/electrical-submersible-pumps/sand-fallback-shield)
+[View commercial product](https://www.slb.com/products-and-services/innovating-in-oil-and-gas/completions/artificial-lift/electrical-submersible-pumps/sand-fallback-shield){: .btn .btn--primary}
 
 I presented the associated work at the 2023 SPE Annual
 Technical Conference and Exhibition (ATCE).
@@ -66,7 +69,7 @@ A. Tripathi, and S. K. Gupta (2023).
 Protection and Active 3D Dispersion System Improve ESP
 Performance in Multiple Wells."
 
-[Read the conference paper](https://onepetro.org/SPEATCE/proceedings-abstract/23ATCE/23ATCE/D021S014R004/535494)
+[Read the conference paper](https://onepetro.org/SPEATCE/proceedings-abstract/23ATCE/23ATCE/D021S014R004/535494){: .btn .btn--primary}
 
 ### Vortex-Based Solid-Liquid Separation
 

@@ -5,9 +5,12 @@ layout: single
 author_profile: true
 ---
 
-**Cornell University | 2019–2021**
+{% include research-project-style.html %}
 
-### Overview
+Cornell University | 2019–2021
+{: .research-project-meta}
+
+## Overview
 
 Conventional time-domain simulations of unsteady flows
 in complex geometries can be computationally expensive,
@@ -19,7 +22,7 @@ of the unsteady Stokes equations, transforming the original
 time-dependent problem into a series of independent
 frequency-domain boundary value problems.
 
-### My Contribution
+## Research Contributions
 
 I implemented a mixed finite-element Stokes solver (MSS)
 in the time domain to establish a controlled benchmark
@@ -38,7 +41,7 @@ spectral solver, MSS enabled a direct assessment of the
 influence of temporal discretization on numerical accuracy
 and computational efficiency.
 
-### Key Findings
+## Key Findings
 
 For the benchmark case of three-dimensional oscillatory
 pipe flow:
@@ -50,7 +53,7 @@ pipe flow:
 - The independence of Fourier modes enabled a highly
   scalable computational framework.
 
-### Publication
+## Publications and Resources
 
 C. Meng, **A. Bhattacharjee**, and M. Esmaily.
 
@@ -59,4 +62,4 @@ time-periodic flows in complex geometries."
 
 *Journal of Computational Physics*, 445, 110601 (2021).
 
-[Paper](https://doi.org/10.1016/j.jcp.2021.110601){: .btn .btn--primary}
+[Read the paper](https://doi.org/10.1016/j.jcp.2021.110601){: .btn .btn--primary}

@@ -5,9 +5,12 @@ layout: single
 author_profile: true
 ---
 
-**Ongoing Research**
+{% include research-project-style.html %}
 
-### Overview
+Georgia Tech | Ongoing research
+{: .research-project-meta}
+
+## Overview
 
 Discovering governing physical relationships directly from data
 is an emerging direction in scientific machine learning.
@@ -19,7 +22,7 @@ This project investigates data-driven physics discovery in
 incompressible two-phase turbulent flows using direct numerical
 simulation (DNS) data.
 
-### Methodology
+## Methodology
 
 The project explores SPIDER, a sparse regression-based
 framework for discovering governing physical relationships
@@ -41,7 +44,7 @@ $$
 \nabla\cdot\mathbf{u}=0
 $$
 
-### Research Objectives
+## Research Objectives
 
 - Discover interpretable physical relationships directly
   from multiphase turbulent flow data.
@@ -51,7 +54,7 @@ $$
 - Assess the robustness of discovered relationships across
   different physical regimes.
 
-### Current Status
+## Current Status
 
 Preliminary results have been obtained using DNS data of
 incompressible two-phase turbulence. Ongoing research focuses

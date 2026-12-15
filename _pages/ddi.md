@@ -5,7 +5,12 @@ layout: single
 author_profile: true
 ---
 
-### Overview
+{% include research-project-style.html %}
+
+Georgia Tech | Journal of Fluid Mechanics — Accepted, 2026
+{: .research-project-meta}
+
+## Overview
 
 Double-diffusive instability (DDI) arises in stratified fluids
 when two density-controlling scalars, such as temperature and
@@ -18,8 +23,7 @@ This collaborative experimental and computational study
 investigates the mechanisms governing finger growth,
 secondary instabilities, and scalar transport.
 
-
-### Computational Methodology
+## Research Contributions
 
 - Extended the CPU-based finite-volume solver ExaFlow3D
   by implementing coupled thermal and solutal transport
@@ -31,7 +35,7 @@ secondary instabilities, and scalar transport.
   particle image velocimetry (PIV) and planar laser-induced
   fluorescence (PLIF) measurements.
 
-### Key Findings
+## Key Findings
 
 - Predicted fingertip propagation velocities within 4.5%
   of experimental measurements across three salinity contrasts.
@@ -44,7 +48,7 @@ secondary instabilities, and scalar transport.
   to buoyancy to explain the mechanisms governing finger
   growth and saturation.
 
-### Publication
+## Publications and Resources
 
 M. Mohaghar, **A. Bhattacharjee**, S. S. Jain,
 and D. R. Webster.
@@ -54,4 +58,4 @@ instability."
 
 *Journal of Fluid Mechanics*, 2026 (Accepted).
 
-[Paper](https://doi.org/10.1017/jfm.2026.12426){: .btn .btn--primary}
+[Read the paper](https://doi.org/10.1017/jfm.2026.12426){: .btn .btn--primary}
