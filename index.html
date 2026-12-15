@@ -1,16 +1,166 @@
 ---
 layout: single
 author_profile: true
-title: "Welcome"
+title: "Anirban Bhattacharjee"
 ---
 
-<p>
-  I am a Ph.D. student in Mechanical Engineering at Georgia Tech,
-  working at the intersection of scientific machine learning,
-  computational physics, and fluid dynamics.
+<style>
+  .home-subtitle {
+    font-size: 1.05em;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  .home-interests {
+    color: #666;
+    font-size: 0.8em;
+    margin-bottom: 24px;
+  }
+
+  .home-intro {
+    font-size: 0.9em;
+    line-height: 1.65;
+  }
+
+  .home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 24px 0 32px;
+  }
+
+  .featured-project {
+    padding: 16px 0;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .featured-project h3 {
+    font-size: 0.95em;
+    margin: 0 0 6px;
+  }
+
+  .featured-project h3 a {
+    text-decoration: none;
+  }
+
+  .featured-project h3 a:hover {
+    text-decoration: underline;
+  }
+
+  .featured-project p {
+    font-size: 0.85em;
+    line-height: 1.5;
+    margin: 0;
+  }
+</style>
+
+<p class="home-subtitle">
+  Ph.D. Researcher in Mechanical Engineering, Georgia Tech
 </p>
 
-<p>
-  Explore my <a href="{{ '/research/' | relative_url }}">research</a>
-  or learn more <a href="{{ '/about/' | relative_url }}">about me</a>.
+<p class="home-interests">
+  Scientific Machine Learning · Computational Physics ·
+  High-Performance Computing
+</p>
+
+<div class="home-intro">
+
+  <p>
+    I develop physics-informed and data-driven computational
+    methods for understanding and modeling complex physical
+    systems, with a particular focus on turbulent multiphase flows.
+  </p>
+
+  <p>
+    My research spans scientific machine learning, multiscale
+    modeling, data-driven physics discovery, and large-scale
+    numerical simulations. I am particularly interested in how
+    physical principles can guide the development of machine
+    learning algorithms, and how machine learning can help
+    uncover previously unknown physics.
+  </p>
+
+  <p>
+    Prior to joining Georgia Tech, I worked as a Mechanical
+    Engineer at Schlumberger (SLB), contributing to industrial
+    research, product development, and commercialization.
+    I received my M.S. from Cornell University and my bachelor's
+    degree from IIT Kharagpur.
+  </p>
+
+</div>
+
+<div class="home-actions">
+
+  <a href="{{ '/research/' | relative_url }}"
+     class="btn btn--primary">
+    <i class="fas fa-flask"></i> Explore Research
+  </a>
+
+  <a href="{{ '/assets/files/Anirban_Bhattacharjee_CV.pdf' | relative_url }}"
+     class="btn btn--primary">
+    <i class="fas fa-file-pdf"></i> View CV
+  </a>
+
+  <a href="{{ '/about/' | relative_url }}"
+     class="btn btn--inverse">
+    About Me
+  </a>
+
+</div>
+
+<h2>Selected Research</h2>
+
+<div class="featured-project">
+
+  <h3>
+    <a href="{{ '/research/interfacial-area/' | relative_url }}">
+      Physics-Informed Machine Learning
+    </a>
+  </h3>
+
+  <p>
+    Fractal-based physics-informed learning of unresolved
+    interfacial structures in multiphase turbulence,
+    with improved generalization in data-starved regimes.
+  </p>
+
+</div>
+
+<div class="featured-project">
+
+  <h3>
+    <a href="{{ '/research/mflowdb/' | relative_url }}">
+      MFlowDB
+    </a>
+  </h3>
+
+  <p>
+    An open, high-fidelity multiphase flow database comprising
+    approximately 80 TB of scientific data, spanning over
+    10,000 realizations and 80,000 snapshots.
+  </p>
+
+</div>
+
+<div class="featured-project">
+
+  <h3>
+    <a href="{{ '/research/spider/' | relative_url }}">
+      Data-Driven Physics Discovery
+    </a>
+  </h3>
+
+  <p>
+    Discovery of interpretable governing equations directly
+    from incompressible two-phase turbulent flow data using
+    physics-constrained sparse regression.
+  </p>
+
+</div>
+
+<p style="margin-top: 20px; font-size: 0.85em;">
+  <a href="{{ '/research/' | relative_url }}">
+    View all research projects →
+  </a>
 </p>
